@@ -35,9 +35,9 @@
             overflow-x: hidden;
         }
 
-        /* Top Bar de Escassez */
+        /* Status do grupo */
         .top-urgency-bar {
-            background-color: var(--offer-red);
+            background-color: var(--whatsapp-green);
             color: #FFFFFF;
             font-size: 0.85rem;
             font-weight: 700;
@@ -126,25 +126,14 @@
             100% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0); }
         }
 
-        /* Barra de Vagas */
-        .scarcity-box {
+        /* Status do grupo */
+        .group-status-box {
             max-width: 440px;
             margin: 22px auto 0 auto;
             background: rgba(255, 255, 255, 0.08);
             padding: 12px 16px;
             border-radius: 10px;
             border: 1px solid rgba(255, 255, 255, 0.15);
-        }
-
-        .progress {
-            height: 10px;
-            background-color: #374151;
-            border-radius: 10px;
-            overflow: hidden;
-        }
-
-        .progress-bar {
-            background: linear-gradient(90deg, var(--ml-yellow), var(--offer-orange));
         }
 
         /* Cards de Categoria */
@@ -224,9 +213,9 @@
 </head>
 <body>
 
-    <!-- Barra de Escassez no Topo -->
+    <!-- Status do Grupo -->
     <div class="top-urgency-bar">
-        🔥 ATENÇÃO: Restam poucas vagas gratuitas no Grupo VIP de hoje!
+        ✅ Grupo VIP aberto para novos membros. Entre gratuitamente!
     </div>
 
     <!-- Dobra Principal (Hero) -->
@@ -239,7 +228,7 @@
             </h1>
             
             <p class="hero-subtitle">
-                Monitoramos quedas de preço reais, ofertas relâmpago e cupons ocultos todos os dias. Entre gratuitamente antes que o grupo lote e aproveite antes do estoque acabar.
+                Monitoramos quedas de preço reais, ofertas relâmpago e cupons ocultos todos os dias. Entre gratuitamente e receba as melhores oportunidades no seu WhatsApp.
             </p>
 
             <!-- Botão CTA -->
@@ -250,17 +239,14 @@
                 </a>
             </div>
 
-            <!-- Indicador de Vagas -->
-            <div class="scarcity-box text-start">
+            <!-- Status do Grupo -->
+            <div class="group-status-box text-start">
                 <div class="d-flex justify-content-between align-items-center mb-1" style="font-size: 0.82rem;">
-                    <span class="text-white fw-semibold">Lotação do Grupo #04</span>
-                    <span class="text-warning fw-bold">89% preenchido</span>
-                </div>
-                <div class="progress">
-                    <div class="progress-bar" role="progressbar" style="width: 89%;" aria-valuenow="89" aria-valuemin="0" aria-valuemax="100"></div>
+                    <span class="text-white fw-semibold">Status do grupo</span>
+                    <span class="text-success fw-bold">Aberto para novos membros</span>
                 </div>
                 <div class="text-center mt-2 text-light" style="font-size: 0.78rem; opacity: 0.85;">
-                    <i class="fa-solid fa-lock me-1 text-warning"></i> 100% Gratuito • Sem Spam • Saia quando quiser
+                    <i class="fa-solid fa-unlock me-1 text-success"></i> Vagas disponíveis • 100% Gratuito • Sem Spam
                 </div>
             </div>
         </div>
